@@ -1,0 +1,21 @@
+# Keep the source-pics directory tracked, but never commit source screenshots
+source-pics/*
+!source-pics/.gitkeep
+
+# Never commit generated wallpapers, intermediate assets, or run outputs
+wallpaper-output/
+wallpaper-*/
+
+# Safety net: never commit large image files or local OS/Python clutter
+*.webp
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.bmp
+*.heic
+*.avif
+.DS_Store
+__pycache__/
+*.pyc
