@@ -1,21 +1,11 @@
-# Keep the source-pics directory tracked, but never commit source screenshots
-source-pics/*
+# Default-deny: ignore EVERYTHING by default (screenshots, wallpapers, outputs, temp files)
+*
+
+# Explicitly allow ONLY workflow instructions, modular docs, and the empty source-pics placeholder
+!.gitignore
+!AGENTS.md
+!README.md
+!docs/
+!docs/*.md
+!source-pics/
 !source-pics/.gitkeep
-
-# Never commit generated wallpapers, intermediate assets, or run outputs
-wallpaper-output/
-wallpaper-*/
-
-# Safety net: never commit large image files or local OS/Python clutter
-*.webp
-*.png
-*.jpg
-*.jpeg
-*.tif
-*.tiff
-*.bmp
-*.heic
-*.avif
-.DS_Store
-__pycache__/
-*.pyc
